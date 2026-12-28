@@ -4,207 +4,218 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Venkat Ramaraju</title>
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="icon" href="favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <div class="container">
-        <section id="reads">
+    <div class="page">
+        <aside id="reads">
+            <div class="reads-recent">
             <h2>interesting (recent) reads & listens</h2>
-            <div class="reads-container">
-                <ul id="reads-list">
-                    <li>
-                        <a href="https://arxiv.org/pdf/2607.05712" target="_blank" class="highlight">Scoring a Set, Not Summing Passage Scores: Effective and Efficient Set Retrieval</a>
-                        <p class="achievement">unlike a lot of the other retrieval literature, they do not want to use LLMs during retrieval due to efficiency/latency concerns. beam search to reduce cardinality + perturbations to teach good relative rankings is an intriguing idea.</p>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/watch?v=hBvInWQWpZ0" target="_blank" class="highlight">If UPI Is Free, Who Pays for It?</a>
-                        <p class="achievement">great breakdown of how payment fees are split across various parties (and what value each of them contribute), why the US has a more fragmented payment ecosystem compared to India, and why the project succeeded at massive scale.</p>
-                    </li>
-                    <li>
-                        <a href="https://aclanthology.org/2026.bionlp-1.53.pdf" target="_blank" class="highlight">A Deterministic Multi-Stage Retrieval Pipeline for Longitudinal EHR Question Answering</a>
-                        <p class="achievement">HyDE has to be one of the most counterintuitive techniques i've heard of: generate plausible fake clinical data, extract its entities, then retrieve real notes containing those entities. it works because the generator understands the nuance of medical term similarity.</p>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/watch?v=qz4GQ0zUFRw" target="_blank" class="highlight">World Models, JEPA And The Path To Sample-Efficient RL</a>
-                        <p class="achievement">incredible mathematical breakdown of the combinatorial explosion in states that arise in RL from relatively simple environments.</p>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/watch?v=fNNz9a2OIn4" target="_blank" class="highlight">India's NEXT Economic Crisis: Super El Niño 2026 | Case Study</a>
-                        <p class="achievement">got a better appreciation for just how impactful Monsoon is for the Indian economy because of this video, and the science that determines it. ~600 million people depend on it.</p>
-                    </li>
-                    <li>
-                        <a href="https://arxiv.org/abs/2604.16364" target="_blank" class="highlight">Clinical Note Bloat Reduction for Efficient LLM Use</a>
-                        <p class="achievement">clinical notes also suffer from inefficient tokenization because they're out of distribution, similar to underrepresented or non-Latin languages.</p>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/watch?v=U2IFZ_hw91o" target="_blank" class="highlight">Event Loops Internals And How Redis Handles Multiple Connects on a Single Thread</a>
-                        <p class="achievement">processes, like event loops, get access to the data at execution time when the kernel buffer copies data to user space. event loops focus only on tasks with ready data to avoid being blocked.</p>
-                    </li>
-                    <li>
-                        <a href="https://ai.stanford.edu/blog/tos_stanford_blog/" target="_blank" class="highlight">Theory of Space: Can Foundation Models Construct Spatial Beliefs through Active Exploration?</a>
-                        <p class="achievement">came across this today, very similar to ARC-AGI-3 in its requirement of active exploration + penalization for inefficiency. perhaps this is the future of agentic benchmarks.</p>
-                    </li>
-                    <li>
-                        <a href="https://arcprize.org/media/ARC_AGI_3_Technical_Report.pdf" target="_blank" class="highlight">ARC-AGI-3: A New Challenge for Frontier Agentic Intelligence</a>
-                        <p class="achievement">a truly unique benchmark:
-                        <br>&nbsp;&nbsp;1. out of distribution test environments
-                        <br>&nbsp;&nbsp;2. strongly (imo a bit unfairly) penalizes inefficiency even when the final answer is correct
-                        <br>&nbsp;&nbsp;3. no stated goals or instructions
-                        <br>i wonder if future benchmarks will take grading schemes from this, particularly on the efficiency front.</p>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/watch?v=Q8Fkpi18QXU" target="_blank" class="highlight">Terence Tao on Dwarkesh Patel's podcast</a>
-                        <p class="achievement">a good test of continual learning is to see if a model can take a hard math concept it learned before and still use it in a new chat, even when the idea is hidden inside a bigger problem and phrased totally differently.</p>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/watch?v=rvbyH1nfIrg" target="_blank" class="highlight">Talk on the semantics of "Thinking Traces"</a>
-                        <p class="achievement">no correlation between length of thinking traces and complexity of the task.</p>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/watch?v=641_goNZGog" target="_blank" class="highlight">Arpit Bhayani talks about real engineering for 1 hour straight</a>
-                        <p class="achievement">love the authenticity of this talk: there are no silver bullets in distributed systems, every decision is a tradeoff.</p>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/watch?v=dBFtJUYk-w8" target="_blank" class="highlight">Tata Motors Demerger</a>
-                        <p class="achievement">the unit economic breakdowns this channel gives in its case studies are always impressive, and the analysis of additional value creation from the demerger in this video is the best example of that.</p>
-                    </li>
-                    <li>
-                        <a href="https://www.robin-guo.com/p/life-is-poker-not-chess" target="_blank" class="highlight">Life is Poker, Not Chess</a>
-                        <p class="achievement">an insightful essay on navigating decision making, risk management, and the general randomness of life.</p>
-                    </li>
-                    <li>
-                        <a href="https://arxiv.org/pdf/2402.02680" target="_blank" class="highlight">Large Language Models are Geographically Biased</a>
-                        <p class="achievement">i've gone down somewhat of a rabbit hole on this topic... but i'm just now finding out how deep-seated western biases are in these models, even after preference tuning.</p>
-                    </li>
-                    <li>
-                        <a href="https://arxiv.org/pdf/2402.15018v2" target="_blank" class="highlight">Unintended Impacts of LLM Alignment on Global Representation</a>
-                        <p class="achievement">a truly perplexing finding: pre-alignment, models agree with the Nigerian public opinion the most. post alignment, USA.</p>
-                    </li>
-                    <li>
-                        <a href="https://www.workingtheorys.com/p/doomprompting?utm_source=post-email-title&publication_id=22717&post_id=161879907&utm_campaign=email-post-title&isFreemail=true&r=5jfn5&triedRedirect=true&utm_medium=email" target="_blank" class="highlight">Doomprompting Is the New Doomscrolling.</a>
-                        <p class="achievement">(paraphrased) since writing is thinking, ai will make the "write" and "write-not" into the "think" and "think-not"</p>
-                    </li>
-                    <li>
-                        <a href="https://arxiv.org/pdf/2503.13423" target="_blank" class="highlight">SuperBPE: Space Travel for Language Models</a>
-                        <p class="achievement">tokenization is a balancing act of:
-                        <br>1. bloated vocab sizes due to multi word merges
-                        <br>2. improved token fertility and inference speed
-                        <br>3. preventing suboptimal greedy merges early on</p>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/watch?v=5QcCeSsNRks" target="_blank" class="highlight">François Chollet: ARC-3 and the Path to AGI</a>
-                        <p class="achievement">love his skepticism (watch his dwarkesh interview) and relatively high clarity on the meaning of intelligence
-                            <br>"nothing is truly unique; we are surrounded by isomorphisms." <br> "intelligence is the efficiency with which you operationalize the past to deal with the future"</p>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/watch?v=gZOuzDG5B-w" target="_blank" class="highlight">Multilingual Machine Translation & Evaluation for Indian Languages - @prajdabre at RespAI Lab</a>
-                        <p class="achievement">great summary on the existing state of multilingual llms. his RomanSetu paper is probably the most fun i've had reading a paper</p>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/watch?v=LCEmiRjPEtQ" target="_blank" class="highlight">Andrej Karpathy: Software Is Changing (Again)</a>
-                        <p class="achievement">1. love the llm ~= os analogy<br> 2. start enabling your tools/projects to be easily used by agents.<br> 3. less humans clicking around to set up your tool, more agents doing it.</p>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/watch?v=Lo0FDmSbTp4" target="_blank" class="highlight">The DeepSeek Documentary on Liang Wenfeng, R1 and What's Next</a>
-                        <p class="achievement">incredible video on the before and after of the deepseek moment in january'25</p>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/watch?v=aYK0H85E_oU" target="_blank" class="highlight">How Zepto Became India's Fastest Growing Startup</a>
-                        <p class="achievement">loved the quote 'build so that you get to wake up tomorrow and build again'</p>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/watch?v=y1WnHpedi2A" target="_blank" class="highlight">In-context Mixing (ICM): Code-mixed Prompts for Multilingual LLMs</a>
-                        <p class="achievement">around the same time this paper came out, i was playing around with a project i called "interspersed bilingual decoder" that was similar in its random replacement of certain POS. clearly, they have much stronger evals. </p>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/watch?v=zduSFxRajkE" target="_blank" class="highlight">Let's build the GPT Tokenizer</a>
-                        <p class="achievement">video from last year that i rewatched recently. it inspired me to build polyglot.</p>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/watch?v=y1WnHpedi2A" target="_blank" class="highlight">Do you think that ChatGPT can reason?</a>
-                        <p class="achievement">takeaway: being skeptical is essential in science <br> p.s. i wish i took Dr. Rao's courses during my time @ asu</p>
-                    </li>
-                    <li>
-                        <a href="https://aclanthology.org/2024.naacl-long.158.pdf" target="_blank" class="highlight">Measuring Entrainment in Spontaneous Code-switched Speech</a>
-                        <p class="achievement">would love to run the experiments on a code-switched mix of two low-resource languages, plot language pairs against one another to quantify the "universality" of entrainment.</p>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/watch?v=b0DO0tP06eQ" target="_blank" class="highlight">bg2 pod</a>
-                        <p class="achievement">loved the discussion on how tariffs can breed globally uncompetitive products</p>
-                    </li>
-                    <li>
-                        <a href="https://www.workingtheorys.com/p/make-something-heavy" target="_blank" class="highlight">Make Something Heavy</a>
-                        <p class="achievement">an essay on the importance of creating substantial work that i found particularly eye-opening</p>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/watch?v=LbkO84MsmyM" target="_blank" class="highlight">Sarah Paine: "The War For India" on Dwarkesh Patel's podcast</a>
-                        <p class="achievement">i attended this live lecture in san francisco, it was incredibly informative</p>
-                    </li>
-                    <li>
-                        <a href="https://www.youtube.com/watch?v=ZPUtA3W-7_I" target="_blank" class="highlight">Narendra Modi on Lex Fridman's podcast</a>
-                        <p class="achievement">his wisdom on focus, meditation, and serving his people is inspiring</p>
-                    </li>
-                </ul>
+            <ul class="note-list" id="reads-list">
+                <li>
+                    <a href="https://arxiv.org/pdf/2607.05712" target="_blank" class="item-title">Scoring a Set, Not Summing Passage Scores: Effective and Efficient Set Retrieval</a>
+                    <p class="achievement">unlike a lot of the other retrieval literature, they do not want to use LLMs during retrieval due to efficiency/latency concerns. beam search to reduce cardinality + perturbations to teach good relative rankings is an intriguing idea.</p>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=hBvInWQWpZ0" target="_blank" class="item-title">If UPI Is Free, Who Pays for It?</a>
+                    <p class="achievement">great breakdown of how payment fees are split across various parties (and what value each of them contribute), why the US has a more fragmented payment ecosystem compared to India, and why the project succeeded at massive scale.</p>
+                </li>
+                <li>
+                    <a href="https://aclanthology.org/2026.bionlp-1.53.pdf" target="_blank" class="item-title">A Deterministic Multi-Stage Retrieval Pipeline for Longitudinal EHR Question Answering</a>
+                    <p class="achievement">HyDE has to be one of the most counterintuitive techniques i've heard of: generate plausible fake clinical data, extract its entities, then retrieve real notes containing those entities. it works because the generator understands the nuance of medical term similarity.</p>
+                </li>
+            </ul>
             </div>
-        </section>
+            <div class="reads-more">
+            <h2 class="reads-more-label">more reads & listens</h2>
+            <ul class="note-list">
+                <li>
+                    <a href="https://www.youtube.com/watch?v=qz4GQ0zUFRw" target="_blank" class="item-title">World Models, JEPA And The Path To Sample-Efficient RL</a>
+                    <p class="achievement">incredible mathematical breakdown of the combinatorial explosion in states that arise in RL from relatively simple environments.</p>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=fNNz9a2OIn4" target="_blank" class="item-title">India's NEXT Economic Crisis: Super El Niño 2026 | Case Study</a>
+                    <p class="achievement">got a better appreciation for just how impactful Monsoon is for the Indian economy because of this video, and the science that determines it. ~600 million people depend on it.</p>
+                </li>
+                <li>
+                    <a href="https://arxiv.org/abs/2604.16364" target="_blank" class="item-title">Clinical Note Bloat Reduction for Efficient LLM Use</a>
+                    <p class="achievement">clinical notes also suffer from inefficient tokenization because they're out of distribution, similar to underrepresented or non-Latin languages.</p>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=U2IFZ_hw91o" target="_blank" class="item-title">Event Loops Internals And How Redis Handles Multiple Connects on a Single Thread</a>
+                    <p class="achievement">processes, like event loops, get access to the data at execution time when the kernel buffer copies data to user space. event loops focus only on tasks with ready data to avoid being blocked.</p>
+                </li>
+                <li>
+                    <a href="https://ai.stanford.edu/blog/tos_stanford_blog/" target="_blank" class="item-title">Theory of Space: Can Foundation Models Construct Spatial Beliefs through Active Exploration?</a>
+                    <p class="achievement">came across this today, very similar to ARC-AGI-3 in its requirement of active exploration + penalization for inefficiency. perhaps this is the future of agentic benchmarks.</p>
+                </li>
+                <li>
+                    <a href="https://arcprize.org/media/ARC_AGI_3_Technical_Report.pdf" target="_blank" class="item-title">ARC-AGI-3: A New Challenge for Frontier Agentic Intelligence</a>
+                    <p class="achievement">a truly unique benchmark:<br>1. out of distribution test environments<br>2. strongly (imo a bit unfairly) penalizes inefficiency even when the final answer is correct<br>3. no stated goals or instructions<br>i wonder if future benchmarks will take grading schemes from this, particularly on the efficiency front.</p>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=Q8Fkpi18QXU" target="_blank" class="item-title">Terence Tao on Dwarkesh Patel's podcast</a>
+                    <p class="achievement">a good test of continual learning is to see if a model can take a hard math concept it learned before and still use it in a new chat, even when the idea is hidden inside a bigger problem and phrased totally differently.</p>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=rvbyH1nfIrg" target="_blank" class="item-title">Talk on the semantics of "Thinking Traces"</a>
+                    <p class="achievement">no correlation between length of thinking traces and complexity of the task.</p>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=641_goNZGog" target="_blank" class="item-title">Arpit Bhayani talks about real engineering for 1 hour straight</a>
+                    <p class="achievement">love the authenticity of this talk: there are no silver bullets in distributed systems, every decision is a tradeoff.</p>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=dBFtJUYk-w8" target="_blank" class="item-title">Tata Motors Demerger</a>
+                    <p class="achievement">the unit economic breakdowns this channel gives in its case studies are always impressive, and the analysis of additional value creation from the demerger in this video is the best example of that.</p>
+                </li>
+                <li>
+                    <a href="https://www.robin-guo.com/p/life-is-poker-not-chess" target="_blank" class="item-title">Life is Poker, Not Chess</a>
+                    <p class="achievement">an insightful essay on navigating decision making, risk management, and the general randomness of life.</p>
+                </li>
+                <li>
+                    <a href="https://arxiv.org/pdf/2402.02680" target="_blank" class="item-title">Large Language Models are Geographically Biased</a>
+                    <p class="achievement">i've gone down somewhat of a rabbit hole on this topic... but i'm just now finding out how deep-seated western biases are in these models, even after preference tuning.</p>
+                </li>
+                <li>
+                    <a href="https://arxiv.org/pdf/2402.15018v2" target="_blank" class="item-title">Unintended Impacts of LLM Alignment on Global Representation</a>
+                    <p class="achievement">a truly perplexing finding: pre-alignment, models agree with the Nigerian public opinion the most. post alignment, USA.</p>
+                </li>
+                <li>
+                    <a href="https://www.workingtheorys.com/p/doomprompting?utm_source=post-email-title&publication_id=22717&post_id=161879907&utm_campaign=email-post-title&isFreemail=true&r=5jfn5&triedRedirect=true&utm_medium=email" target="_blank" class="item-title">Doomprompting Is the New Doomscrolling.</a>
+                    <p class="achievement">(paraphrased) since writing is thinking, ai will make the "write" and "write-not" into the "think" and "think-not"</p>
+                </li>
+                <li>
+                    <a href="https://arxiv.org/pdf/2503.13423" target="_blank" class="item-title">SuperBPE: Space Travel for Language Models</a>
+                    <p class="achievement">tokenization is a balancing act of:<br>1. bloated vocab sizes due to multi word merges<br>2. improved token fertility and inference speed<br>3. preventing suboptimal greedy merges early on</p>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=5QcCeSsNRks" target="_blank" class="item-title">François Chollet: ARC-3 and the Path to AGI</a>
+                    <p class="achievement">love his skepticism (watch his dwarkesh interview) and relatively high clarity on the meaning of intelligence<br>"nothing is truly unique; we are surrounded by isomorphisms."<br>"intelligence is the efficiency with which you operationalize the past to deal with the future"</p>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=gZOuzDG5B-w" target="_blank" class="item-title">Multilingual Machine Translation & Evaluation for Indian Languages - @prajdabre at RespAI Lab</a>
+                    <p class="achievement">great summary on the existing state of multilingual llms. his RomanSetu paper is probably the most fun i've had reading a paper</p>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=LCEmiRjPEtQ" target="_blank" class="item-title">Andrej Karpathy: Software Is Changing (Again)</a>
+                    <p class="achievement">1. love the llm ~= os analogy<br>2. start enabling your tools/projects to be easily used by agents.<br>3. less humans clicking around to set up your tool, more agents doing it.</p>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=Lo0FDmSbTp4" target="_blank" class="item-title">The DeepSeek Documentary on Liang Wenfeng, R1 and What's Next</a>
+                    <p class="achievement">incredible video on the before and after of the deepseek moment in january'25</p>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=aYK0H85E_oU" target="_blank" class="item-title">How Zepto Became India's Fastest Growing Startup</a>
+                    <p class="achievement">loved the quote 'build so that you get to wake up tomorrow and build again'</p>
+                </li>
+                <li>
+                    <a href="https://aclanthology.org/2024.acl-long.228.pdf" target="_blank" class="item-title">In-context Mixing (ICM): Code-mixed Prompts for Multilingual LLMs</a>
+                    <p class="achievement">around the same time this paper came out, i was playing around with a project i called "interspersed bilingual decoder" that was similar in its random replacement of certain POS. clearly, they have much stronger evals.</p>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=zduSFxRajkE" target="_blank" class="item-title">Let's build the GPT Tokenizer</a>
+                    <p class="achievement">video from last year that i rewatched recently. it inspired me to build polyglot.</p>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=y1WnHpedi2A" target="_blank" class="item-title">Do you think that ChatGPT can reason?</a>
+                    <p class="achievement">takeaway: being skeptical is essential in science<br>p.s. i wish i took Dr. Rao's courses during my time @ asu</p>
+                </li>
+                <li>
+                    <a href="https://aclanthology.org/2024.naacl-long.158.pdf" target="_blank" class="item-title">Measuring Entrainment in Spontaneous Code-switched Speech</a>
+                    <p class="achievement">would love to run the experiments on a code-switched mix of two low-resource languages, plot language pairs against one another to quantify the "universality" of entrainment.</p>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=b0DO0tP06eQ" target="_blank" class="item-title">bg2 pod</a>
+                    <p class="achievement">loved the discussion on how tariffs can breed globally uncompetitive products</p>
+                </li>
+                <li>
+                    <a href="https://www.workingtheorys.com/p/make-something-heavy" target="_blank" class="item-title">Make Something Heavy</a>
+                    <p class="achievement">an essay on the importance of creating substantial work that i found particularly eye-opening</p>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=LbkO84MsmyM" target="_blank" class="item-title">Sarah Paine: "The War For India" on Dwarkesh Patel's podcast</a>
+                    <p class="achievement">i attended this live lecture in san francisco, it was incredibly informative</p>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/watch?v=ZPUtA3W-7_I" target="_blank" class="item-title">Narendra Modi on Lex Fridman's podcast</a>
+                    <p class="achievement">his wisdom on focus, meditation, and serving his people is inspiring</p>
+                </li>
+            </ul>
+            </div>
+        </aside>
 
-        <main class="main-column">
-        <header>
-            <div class="social-links">
-                <a href="https://github.com/VenkatRamaraju">github</a>
-                <a href="https://x.com/venky_ramaraju">twitter</a>
-                <a href="https://www.linkedin.com/in/venkat-ramaraju/">linkedin</a>
-                <a href="mailto:vsr3@stanford.edu">email</a>
-            </div>
-            <div class="profile-header">
+        <div class="main">
+        <header class="site-header">
+            <div class="identity">
                 <div class="profile-image">
                     <img
                         src="portrait-300.jpg"
                         srcset="portrait-300.jpg 1x, portrait-600.jpg 2x"
                         alt="Venkat Ramaraju"
-                        width="150"
-                        height="150"
+                        width="72"
+                        height="72"
                     >
                 </div>
-                <div class="profile-info">
-                    <h1>Venkat Ramaraju</h1>
-                    <p>engineering manager @ tabapay. student + researcher @ stanford.</p>
-                    <p>interested in LLM capability parity across languages and domains.</p>
+                <div class="identity-copy">
+                    <div class="topbar">
+                        <h1>Venkat Ramaraju</h1>
+                        <nav class="social-links">
+                            <a href="https://github.com/VenkatRamaraju">github</a>
+                            <a href="https://x.com/venky_ramaraju">twitter</a>
+                            <a href="https://www.linkedin.com/in/venkat-ramaraju/">linkedin</a>
+                            <a href="mailto:vsr3@stanford.edu">email</a>
+                        </nav>
+                    </div>
+                    <div class="intro-copy">
+                        <p>engineering lead @ <a href="https://www.tabapay.com" target="_blank">tabapay</a>.<br>student and researcher @ <a href="https://alsentzerlab.org/" target="_blank">stanford</a>.</p>
+                        <p>interested in LLM capability parity across languages.</p>
+                    </div>
                 </div>
             </div>
         </header>
 
-        <div class="main-body">
         <section id="experience">
             <h2>experience</h2>
             <ul class="experience-list">
                 <li>
-                    <img class="org-logo" src="images/tabapay.png" alt="TabaPay" width="36" height="36">
-                    <span class="job-title">engineering manager <span class="highlight-company"><a href="https://www.tabapay.com" target="_blank">@ tabapay</a></span></span>
+                    <img class="org-logo" src="images/tabapay.png" alt="TabaPay" width="32" height="32">
+                    <span class="job-title">engineering lead <span class="highlight-company"><a href="https://www.tabapay.com" target="_blank">@ tabapay</a></span></span>
                     <span class="duration">jan'23 - present</span>
                 </li>
                 <li>
-                    <img class="org-logo" src="images/stanford.png" alt="Stanford" width="28" height="40">
+                    <img class="org-logo" src="images/stanford.png" alt="Stanford" width="24" height="32">
                     <span class="job-title">research assistant <span class="highlight-company"><a href="https://alsentzerlab.org/" target="_blank">@ alsentzer labs, stanford</a></span></span>
                     <span class="duration">jun'26 - present</span>
                 </li>
                 <li>
-                    <img class="org-logo" src="images/amazon.png" alt="Amazon" width="34" height="36">
+                    <img class="org-logo" src="images/accel.svg" alt="Accel" width="32" height="32">
+                    <span class="job-title">fellow <span class="highlight-company"><a href="https://stvp.stanford.edu/alp" target="_blank">@ accel, stanford venture technology program</a></span></span>
+                    <span class="duration">jan'27 - present</span>
+                </li>
+                <li>
+                    <img class="org-logo" src="images/amazon.png" alt="Amazon" width="30" height="32">
                     <span class="job-title">sde <span class="highlight-company"><a href="https://www.linkedin.com/company/lab126/" target="_blank">@ amazon lab126</a></span></span>
                     <span class="duration">jun'22 - jan'23</span>
                 </li>
                 <li>
-                    <img class="org-logo" src="images/redhat.svg" alt="Red Hat" width="32" height="40">
+                    <img class="org-logo" src="images/redhat.svg" alt="Red Hat" width="28" height="32">
                     <span class="job-title">swe intern <span class="highlight-company"><a href="https://github.com/operator-framework/operator-sdk" target="_blank">@ redhat</a></span></span>
                     <span class="duration">may'21 - jun'22</span>
                 </li>
                 <li>
-                    <img class="org-logo" src="images/asu.png" alt="ASU" width="21" height="40">
+                    <img class="org-logo" src="images/asu.png" alt="ASU" width="18" height="32">
                     <span class="job-title">researcher <span class="highlight-company"><a href="https://biodesign.asu.edu/cxfel/" target="_blank">@ compact x-ray free electron lab, asu</a></span></span>
                     <span class="duration">jan'21 - may'21</span>
                 </li>
                 <li>
-                    <img class="org-logo" src="images/asu.png" alt="ASU" width="21" height="40">
+                    <img class="org-logo" src="images/asu.png" alt="ASU" width="18" height="32">
                     <span class="job-title">teaching assistant, <span class="highlight-company"><a href="https://courses.ea.asu.edu/assets/courses/CSE%20110_%20Programming%20for%20Everyone_%20Introduction%20to%20Programming.pdf" target="_blank">cse 110 @ asu</a></span></span>
                     <span class="duration">3 semesters</span>
                 </li>
@@ -215,12 +226,12 @@
             <h2>education</h2>
             <ul class="experience-list">
                 <li>
-                    <img class="org-logo" src="images/stanford.png" alt="Stanford" width="28" height="40">
+                    <img class="org-logo" src="images/stanford.png" alt="Stanford" width="24" height="32">
                     <span class="job-title">masters in computational and mathematical engineering <span class="highlight-company"><a href="https://icme.stanford.edu/academics-admission/icme-master-science" target="_blank">@ stanford university</a></span></span>
                     <span class="duration">jun'26 - present</span>
                 </li>
                 <li>
-                    <img class="org-logo" src="images/asu.png" alt="ASU" width="21" height="40">
+                    <img class="org-logo" src="images/asu.png" alt="ASU" width="18" height="32">
                     <span class="job-title">bachelors in computer science <span class="highlight-company"><a href="https://www.asu.edu" target="_blank">@ arizona state university</a></span></span>
                     <span class="duration">aug'18 - dec'21</span>
                 </li>
@@ -229,61 +240,67 @@
 
         <section id="projects">
             <h2>projects</h2>
-            <p style="font-style: italic; opacity: 0.7;">some large efforts, some weekend hacking projects</p>
-            <ul>
+            <p class="section-note">some large efforts, some weekend hacking projects</p>
+            <ul class="note-list">
                 <li>
-                    <a href="https://github.com/VenkatRamaraju/polydb" target="_blank" class="highlight">polydb</a>: a vector database written from scratch in go
+                    <a href="https://github.com/VenkatRamaraju/polydb" target="_blank" class="item-title">polydb</a>
+                    <p class="item-lead">a vector database written from scratch in go</p>
                     <p class="achievement">trained an embedding model from scratch via sgns + pytorch. apiserver communicates with vector services via grpc. more training runs in progress.</p>
                     <p class="achievement">at some point, i may completely overhaul the model and train it to align semantically similar sentences from different languages into similar vector spaces. this would allow users to search various documents in whatever language they would like.</p>
                 </li>
                 <li>
-                    <a href="https://github.com/VenkatRamaraju/flowcast" target="_blank" class="highlight">flowcast</a>: an xgboost model that predicts 15-minute net bike flow for lyft bike stations in the bay area
-                    <p class="achievement">1. trained an xgboost model on 4 years of lyft bike rides to predict net bike flow throughout the day for each station based on weather, day/time and other signals. <br>2. achieved a MAE of 1.07 on the validation set.
-                        <br>3. built a fullstack app (fastapi + react) to interactively run model inference. <br>4. need to increase feature vectors, perhaps adding information about ongoing events in the area of the station.</p>
+                    <a href="https://github.com/VenkatRamaraju/flowcast" target="_blank" class="item-title">flowcast</a>
+                    <p class="item-lead">an xgboost model that predicts 15-minute net bike flow for lyft bike stations in the bay area</p>
+                    <p class="achievement">1. trained an xgboost model on 4 years of lyft bike rides to predict net bike flow throughout the day for each station based on weather, day/time and other signals.<br>2. achieved a MAE of 1.07 on the validation set.<br>3. built a fullstack app (fastapi + react) to interactively run model inference.<br>4. need to increase feature vectors, perhaps adding information about ongoing events in the area of the station.</p>
                 </li>
                 <li>
-                    <a href="https://github.com/VenkatRamaraju/polyglot" target="_blank" class="highlight">polyglot</a>: a multilingual tokenizer implemented from scratch in go via the byte-pair encoding algorithm
+                    <a href="https://github.com/VenkatRamaraju/polyglot" target="_blank" class="item-title">polyglot</a>
+                    <p class="item-lead">a multilingual tokenizer implemented from scratch in go via the byte-pair encoding algorithm</p>
                     <p class="achievement">achieves uniform compression and fertility across 10 diverse scripts. training to achieve 5.0 compression in progress.</p>
                 </li>
                 <li>
-                    <a href="https://github.com/VenkatRamaraju/venkbot" target="_blank" class="highlight">venkbot</a>: a personal agentic toolkit to automate mundane tasks in my life
+                    <a href="https://github.com/VenkatRamaraju/venkbot" target="_blank" class="item-title">venkbot</a>
+                    <p class="item-lead">a personal agentic toolkit to automate mundane tasks in my life</p>
                     <p class="achievement">whatsapp chat (twilio) hits my self-hosted server; an llm-backed dispatcher invokes the right mix of bespoke tools + mcps to perform the task.</p>
                 </li>
                 <li>
-                    <a href="http://dataquest.work/login" target="_blank" class="highlight">dataquest.ai</a>: an authenticated ai natural language querying tool for documents, datasets, videos, emails, etc. 
-                    <br>this application implements rate limiting, request caching, and connection pooling from scratch.
+                    <span class="item-title">dataquest.ai</span>
+                    <p class="item-lead">an authenticated ai natural language querying tool for documents, datasets, videos, emails, etc. this application implements rate limiting, request caching, and connection pooling from scratch.</p>
                     <p class="achievement">leverages pinecone, langchain with gpt3.5 turbo, gmail api, youtube transcription api, and stripe api integrations.</p>
                 </li>
                 <li>
-                    <a href="https://github.com/VenkatRamaraju/whaletracker" target="_blank" class="highlight">whaletracker</a>: realtime whale trade tracker with polymarket websockets
+                    <a href="https://github.com/VenkatRamaraju/whaletracker" target="_blank" class="item-title">whaletracker</a>
+                    <p class="item-lead">realtime whale trade tracker with polymarket websockets</p>
                     <p class="achievement">dynamically discovers and subscribes to new markets, computes a spread asymmetry pressure metric, stores data in redis, sends email alerts on threshold breach</p>
                 </li>
                 <li>
-                    <a href="https://github.com/VenkatRamaraju/gpt-oss-fb-finetuned" target="_blank" class="highlight">fb-finetuned</a>: finetuned gpt-oss-20b on 1.5 yrs of my facebook texts to learn my texting style
+                    <a href="https://github.com/VenkatRamaraju/gpt-oss-fb-finetuned" target="_blank" class="item-title">fb-finetuned</a>
+                    <p class="item-lead">finetuned gpt-oss-20b on 1.5 yrs of my facebook texts to learn my texting style</p>
                     <p class="achievement">1. built a dataset generation agent with langgraph + ollama (llama3.2b)<br>2. finetuned gpt-oss-20b with peft + lora (shoutout unsloth!)<br>3. will create a stt pipeline soon with the finetuned model</p>
                 </li>
                 <li>
-                    <a href="https://github.com/VenkatRamaraju/zillow-bot" target="_blank" class="highlight">zillow-bot</a>: a bot that emails you new weekly zillow postings based on your search criteria
+                    <a href="https://github.com/VenkatRamaraju/zillow-bot" target="_blank" class="item-title">zillow-bot</a>
+                    <p class="item-lead">a bot that emails you new weekly zillow postings based on your search criteria</p>
                     <p class="achievement">1. rapid api for access to zillow data<br>2. s3 to store reports<br>3. weekly cronjob set up with github actions for workflow automation</p>
                 </li>
                 <li>
-                    <a href="https://github.com/VenkatRamaraju/" target="_blank" class="highlight">interspersed bilingual decoder (ibd)</a>: a code-mixing decoder-only model fine tuned on top of Llama-3.1.
+                    <span class="item-title">interspersed bilingual decoder (ibd)</span>
+                    <p class="item-lead">a code-mixing decoder-only model fine tuned on top of Llama-3.1.</p>
                     <p class="achievement">generated hinglish code-mixed datasets using pos tagging with stanza/spacy, performed sft + dpo for alignment.</p>
                 </li>
                 <li>
-                    <a href="https://github.com/VenkatRamaraju/Agora" target="_blank" class="highlight">agora</a>: stock recommender based on public sentiment
+                    <a href="https://github.com/VenkatRamaraju/Agora" target="_blank" class="item-title">agora</a>
+                    <p class="item-lead">stock recommender based on public sentiment</p>
                     <p class="achievement">uses VADER sentiment analysis models, daily web scrapers using selenium, yfinance api, xgboost and random forest ensemble models</p>
                     <p class="achievement">big shoutout to Dr. Ajay Bansal and his PhD student James Smith for their support in elevating this project.</p>
                 </li>
             </ul>
         </section>
+
         <footer>
-            <div class="copyright">
-                &copy; 2026 Venkat Ramaraju
-            </div>
+            <div class="copyright">&copy; 2026 Venkat Ramaraju</div>
         </footer>
         </div>
-        </main>
     </div>
 </body>
 </html>
